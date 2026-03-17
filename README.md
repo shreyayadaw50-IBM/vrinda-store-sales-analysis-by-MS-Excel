@@ -47,4 +47,7 @@ Author
 Shreya Yadav
 BBA Business Analytics Student
 Learning Data Analytics with Excel, Power BI, and Python.
+## Dashboard preview
+[Dasdhboard](Screenshot 2026-03-16 115425.png)
+
 
